@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "lumina-visuals",
+  "version": "${version}",
+  "name": "Lumina Visuals",
+  "description": "5-tab aesthetic ClickGUI, transparent HUDs, visual effects, waypoints, and cosmetics for Minecraft 1.21.4.",
+  "authors": ["LuminaTeam"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.lumina.visuals.LuminaClient"
+    ]
+  },
+  "mixins": [
+    "lumina-visuals.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
